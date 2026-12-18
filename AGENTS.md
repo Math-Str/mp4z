@@ -1,3 +1,4 @@
+#A program write in python, that can read and play mp4 files;
 #The project must be minimalist;
 #The project must be less small as possible;
 #The project must sacrifice the first and second line if needed for securit;
@@ -11,3 +12,7 @@
 #Do error treatment;
 #Document everything;
 #explain everything;
+#Observe GPL3.0 rules or be even more liberal than that;
+#Do not copy code;
+#Go to:
+  >README.md
