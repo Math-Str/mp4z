@@ -11,6 +11,7 @@ AGENTS.md
     Try to maintain two branches.
     You can make commits.
     You can merge branches.
+    You can change the imports.
     Handle errors properly.
     Document everything.
     Explain everything.
