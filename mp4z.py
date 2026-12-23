@@ -16,3 +16,6 @@ while video.isOpened():
 
 video.release()
 cv2.destroyAllWindows()
+
+pygame.mixer.music.stop()
+pygame.mixer.quit()
