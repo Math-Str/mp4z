@@ -1,5 +1,6 @@
-
-import cv2
+import cv2, pygame
+pygame.mixer.init(); pygame.mixer.music.load("video.mp3");
+pygame.mixer.music.play
 
 video = cv2.VideoCapture("video.mp4")
 
@@ -15,3 +16,6 @@ while video.isOpened():
 
 video.release()
 cv2.destroyAllWindows()
+
+pygame.mixer.music.stop()
+pygame.mixer.quit()
